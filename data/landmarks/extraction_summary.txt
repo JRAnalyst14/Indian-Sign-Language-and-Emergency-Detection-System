@@ -1,0 +1,6 @@
+Landmark Extraction Summary
+==========================
+Total successful extractions: 30884
+Total failed extractions: 1061
+Success rate: 96.7%
+Letters processed: A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z

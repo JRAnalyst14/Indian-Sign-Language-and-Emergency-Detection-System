@@ -1,0 +1,35 @@
+Train/Test Split Summary
+=======================
+Total training samples: 24707
+Total test samples: 6177
+Train/Test ratio: 4.00
+Test size: 0.2
+Random state: 42
+
+Per-letter breakdown:
+A: Train=960 (80.0%), Test=240 (20.0%)
+B: Train=950 (80.0%), Test=238 (20.0%)
+C: Train=1062 (80.0%), Test=265 (20.0%)
+D: Train=960 (80.0%), Test=240 (20.0%)
+E: Train=960 (80.0%), Test=240 (20.0%)
+F: Train=960 (80.0%), Test=240 (20.0%)
+G: Train=958 (80.0%), Test=240 (20.0%)
+H: Train=960 (80.0%), Test=240 (20.0%)
+I: Train=1103 (80.0%), Test=276 (20.0%)
+J: Train=960 (80.0%), Test=240 (20.0%)
+K: Train=960 (80.0%), Test=240 (20.0%)
+L: Train=960 (80.0%), Test=240 (20.0%)
+M: Train=960 (80.0%), Test=240 (20.0%)
+N: Train=957 (80.0%), Test=239 (20.0%)
+O: Train=1049 (80.0%), Test=262 (20.0%)
+P: Train=722 (80.0%), Test=181 (20.0%)
+Q: Train=593 (80.0%), Test=148 (20.0%)
+R: Train=960 (80.0%), Test=240 (20.0%)
+S: Train=926 (80.0%), Test=231 (20.0%)
+T: Train=960 (80.0%), Test=240 (20.0%)
+U: Train=959 (80.0%), Test=240 (20.0%)
+V: Train=1028 (80.0%), Test=257 (20.0%)
+W: Train=960 (80.0%), Test=240 (20.0%)
+X: Train=960 (80.0%), Test=240 (20.0%)
+Y: Train=960 (80.0%), Test=240 (20.0%)
+Z: Train=960 (80.0%), Test=240 (20.0%)

@@ -1,0 +1,47 @@
+{
+  "total_images_processed": 96,
+  "successful_extractions": 70,
+  "failed_extractions": 26,
+  "classes_processed": {
+    "ACCIDENT": {
+      "original": 1,
+      "augmented": 3,
+      "failed": 8
+    },
+    "AMBULANCE": {
+      "original": 1,
+      "augmented": 9,
+      "failed": 2
+    },
+    "DANGER": {
+      "original": 1,
+      "augmented": 9,
+      "failed": 2
+    },
+    "DOCTOR": {
+      "original": 1,
+      "augmented": 9,
+      "failed": 2
+    },
+    "EMERGENCY": {
+      "original": 1,
+      "augmented": 9,
+      "failed": 2
+    },
+    "FIRE": {
+      "original": 1,
+      "augmented": 9,
+      "failed": 2
+    },
+    "HELP": {
+      "original": 1,
+      "augmented": 9,
+      "failed": 2
+    },
+    "POLICE": {
+      "original": 0,
+      "augmented": 6,
+      "failed": 6
+    }
+  }
+}
